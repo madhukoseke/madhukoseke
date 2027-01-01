@@ -15,7 +15,7 @@ Built a private local AI solution using NemoClaw, OpenShell, OpenClaw, and open-
 - **[Data Engineering Skill](https://github.com/madhukoseke/de-skills)** · A vendor-neutral agent skill for building and operating production data systems.
 - **[AirMemory](https://github.com/madhukoseke/AirMemory)** · Graph-based operational memory for Apache Airflow incidents and validated fixes.
 - **[ForgeGuard](https://github.com/madhukoseke/ForgeGuard)** · Guardrails, approvals, audit trails, and rollback for AI agents working with databases.
-- **[Age of AI Agents](https://github.com/madhukoseke/age-of-ai-agents)** · A coordinated multi-agent workflow for research, fact-checking, and reporting.
+- **[Contribrick](https://github.com/madhukoseke/contribrick)** · An arcade brick-breaker built from your GitHub contribution graph, live as an iOS app on the App Store.
 - **[21 Days of Python](https://github.com/madhukoseke/21daysofpython)** · A practical Python curriculum built around daily notebooks and exercises.
 
 ## Current build focus
